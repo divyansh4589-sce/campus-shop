@@ -1,0 +1,186 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f6f8;
+  color: #222;
+}
+
+header {
+  background-color: #12304f;
+  color: white;
+  padding: 15px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+header p {
+  margin: 0;
+}
+
+main {
+  max-width: 1000px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+h2 {
+  color: #12304f;
+}
+
+/* Product cards */
+#product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.card .image {
+  background-color: #dbe7f3;
+  color: #12304f;
+  font-size: 28px;
+  font-weight: bold;
+  height: 100px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card h3 {
+  margin: 10px 0 4px;
+}
+
+.card .category {
+  color: #777;
+  font-size: 13px;
+  margin: 0 0 8px;
+}
+
+.card .price {
+  font-weight: bold;
+  margin: 0 0 10px;
+}
+
+button {
+  background-color: #1a6fd4;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #1458a8;
+}
+
+.remove-btn {
+  background-color: #c0392b;
+}
+
+.remove-btn:hover {
+  background-color: #962d22;
+}
+
+.qty-btn {
+  padding: 4px 10px;
+}
+
+/* Cart */
+#cart-area {
+  background-color: white;
+  border-radius: 8px;
+  padding: 15px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  text-align: left;
+  padding: 8px;
+  border-bottom: 1px solid #ddd;
+}
+
+.totals {
+  margin-top: 15px;
+  text-align: right;
+}
+
+.totals p {
+  margin: 4px 0;
+}
+
+.grand-total {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.empty-message {
+  text-align: center;
+  color: #666;
+}
+
+/* Dialog */
+dialog {
+  border: none;
+  border-radius: 8px;
+  padding: 20px;
+  width: 90%;
+  max-width: 450px;
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.demo-note {
+  background-color: #fff3cd;
+  color: #7a5b00;
+  padding: 8px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.dialog-buttons {
+  margin-top: 15px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* Phones */
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  #product-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

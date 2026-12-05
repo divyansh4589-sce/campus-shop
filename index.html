@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Corner Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Campus Corner Shop</h1>
+    <p>Cart items: <span id="cart-count">0</span></p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Products</h2>
+      <div id="product-list"></div>
+    </section>
+
+    <section>
+      <h2>Your Cart</h2>
+      <div id="cart-area"></div>
+    </section>
+  </main>
+
+  <!-- Checkout preview (modal) -->
+  <dialog id="checkout-dialog">
+    <h2>Order Summary</h2>
+    <p class="demo-note">DEMONSTRATION ONLY - no payment is taken.</p>
+    <div id="checkout-content"></div>
+    <div class="dialog-buttons">
+      <button id="close-dialog">Close</button>
+      <button id="place-order">Place demo order</button>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
