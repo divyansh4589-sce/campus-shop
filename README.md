@@ -17,12 +17,21 @@ A mini e-commerce app built with plain HTML, CSS and JavaScript (no frameworks).
 
 ## Project structure
 
-````
+```
 campus-shop/
 ├── index.html   # page structure
 ├── style.css    # styling
-└── script.js    # products, cart logic, rendering
-````
+├── script.js    # products, cart logic, rendering
+└── images/      # product pictures
+    ├── notebook.jpg
+    ├── pen-pack.jpg
+    ├── desk-lamp.jpg
+    ├── water-bottle.jpg
+    ├── backpack.jpg
+    ├── headphones.jpg
+    ├── sticky-notes.jpg
+    └── phone-stand.jpg
+```
 
 ## How to run
 
