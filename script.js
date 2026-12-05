@@ -1,14 +1,14 @@
 // ---------- 1. DATA ----------
 // Prices are stored as numbers. We only format them when showing them.
 var products = [
-  { id: 1, name: "Notebook", price: 120, category: "Stationery", image: "NB" },
-  { id: 2, name: "Pen pack", price: 80, category: "Stationery", image: "PN" },
-  { id: 3, name: "Desk lamp", price: 650, category: "Home", image: "DL" },
-  { id: 4, name: "Water bottle", price: 299, category: "Lifestyle", image: "WB" },
-  { id: 5, name: "Backpack", price: 1499, category: "Bags", image: "BP" },
-  { id: 6, name: "Headphones", price: 899, category: "Electronics", image: "HP" },
-  { id: 7, name: "Sticky notes", price: 60, category: "Stationery", image: "SN" },
-  { id: 8, name: "Phone stand", price: 249, category: "Electronics", image: "PS" }
+  { id: 1, name: "Notebook", price: 120, category: "Stationery", image: "images/notebook.jpg" },
+  { id: 2, name: "Pen pack", price: 80, category: "Stationery", image: "images/pen-pack.jpg" },
+  { id: 3, name: "Desk lamp", price: 650, category: "Home", image: "images/desk-lamp.jpg" },
+  { id: 4, name: "Water bottle", price: 299, category: "Lifestyle", image: "images/water-bottle.jpg" },
+  { id: 5, name: "Backpack", price: 1499, category: "Bags", image: "images/backpack.jpg" },
+  { id: 6, name: "Headphones", price: 899, category: "Electronics", image: "images/headphones.jpg" },
+  { id: 7, name: "Sticky notes", price: 60, category: "Stationery", image: "images/sticky-notes.jpg" },
+  { id: 8, name: "Phone stand", price: 249, category: "Electronics", image: "images/phone-stand.jpg" }
 ];
 
 // ---------- 2. CART STATE ----------
@@ -103,7 +103,7 @@ function renderProducts() {
 
   products.forEach(function (p) {
     html += '<div class="card">';
-    html += '  <div class="image">' + p.image + "</div>";
+    html += '  <img class="product-img" src="' + p.image + '" alt="' + p.name + '">';
     html += "  <h3>" + p.name + "</h3>";
     html += '  <p class="category">' + p.category + "</p>";
     html += '  <p class="price">' + formatMoney(p.price) + "</p>";
@@ -137,7 +137,7 @@ function renderCart() {
     var lineTotal = product.price * cart[id];
 
     html += "<tr>";
-    html += "<td>" + product.name + "</td>";
+    html += '<td><img src="' + product.image + '" alt="" width="40" height="40" style="object-fit:cover;border-radius:4px;vertical-align:middle;"> ' + product.name + "</td>";
     html += "<td>" + formatMoney(product.price) + "</td>";
     html += "<td>";
     html += '<button class="qty-btn" data-id="' + id + '" data-action="minus">-</button> ';
