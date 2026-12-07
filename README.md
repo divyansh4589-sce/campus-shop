@@ -38,9 +38,9 @@ campus-shop/
 1. Download or clone this repository
 2. Open `index.html` in your browser
 
-````bash
+```bash
 git clone https://github.com/divyansh4589-sce/campus-shop.git
-````
+```
 
 ## Technologies used
 
@@ -59,6 +59,5 @@ git clone https://github.com/divyansh4589-sce/campus-shop.git
 ## Note
 
 This is a practice project. Checkout is a demonstration only and no payment is processed.
-````
-Author- Divyansh Singh 
-````
+
+Author: Divyansh Singh
